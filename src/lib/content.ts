@@ -39,6 +39,21 @@ export type Dict = {
     ctaSecondary: string;
     note: string;
     photoNote: string;
+    badges: string[];
+  };
+
+  stats: {
+    eyebrow: string;
+    items: { value: number; suffix?: string; label: string }[];
+  };
+
+  compare: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    usHeading: string;
+    themHeading: string;
+    rows: { us: string; them: string }[];
   };
 
   services: {
@@ -151,6 +166,53 @@ export const content: Record<Lang, Dict> = {
       note: "Care delivered by a board-certified nurse practitioner (FNP-BC), backed by a physician Medical Director.",
       photoNote:
         "Real photo coming soon — your nurse practitioner arriving for an in-home visit in San Antonio.",
+      badges: [
+        "Board-Certified FNP-BC",
+        "Fully Bilingual",
+        "Home Visits Only",
+        "Physician-Backed",
+      ],
+    },
+
+    stats: {
+      eyebrow: "By the numbers",
+      items: [
+        { value: 7, label: "services, one practice" },
+        { value: 2, label: "languages, spoken fluently" },
+        { value: 20, suffix: "+", label: "zip codes served" },
+        { value: 1, label: "nurse practitioner who knows your name" },
+      ],
+    },
+
+    compare: {
+      eyebrow: "Why we beat mail-order",
+      title: "A clinician at your door — not a vial in the mail.",
+      intro:
+        "Telehealth delivery services mail you medication and leave the rest to you. We bring hands-on, in-person care into your home — and stay your provider.",
+      usHeading: "Us To You Mobile Health",
+      themHeading: "Telehealth delivery services",
+      rows: [
+        {
+          us: "A clinician arrives at your home",
+          them: "A vial arrives in the mail",
+        },
+        {
+          us: "Hands-on clinical evaluation",
+          them: "Self-administered injections",
+        },
+        {
+          us: "The same provider every visit",
+          them: "Rotating online providers",
+        },
+        {
+          us: "Full primary care + wellness",
+          them: "Weight loss only",
+        },
+        {
+          us: "Bilingual, San Antonio local",
+          them: "National, no local connection",
+        },
+      ],
     },
 
     services: {
@@ -359,6 +421,53 @@ export const content: Record<Lang, Dict> = {
       note: "Atención brindada por un enfermero practicante certificado (FNP-BC), respaldado por un médico Director Médico.",
       photoNote:
         "Foto real próximamente — tu enfermero practicante llegando para una visita a domicilio en San Antonio.",
+      badges: [
+        "Certificado FNP-BC",
+        "Totalmente Bilingüe",
+        "Solo Visitas a Domicilio",
+        "Respaldo Médico",
+      ],
+    },
+
+    stats: {
+      eyebrow: "En cifras",
+      items: [
+        { value: 7, label: "servicios, una sola práctica" },
+        { value: 2, label: "idiomas, con fluidez" },
+        { value: 20, suffix: "+", label: "códigos postales atendidos" },
+        { value: 1, label: "enfermero practicante que sabe tu nombre" },
+      ],
+    },
+
+    compare: {
+      eyebrow: "Por qué superamos al envío por correo",
+      title: "Un clínico en tu puerta — no un frasco en el correo.",
+      intro:
+        "Los servicios de telesalud por correo te envían el medicamento y dejan el resto en tus manos. Nosotros llevamos atención presencial y práctica a tu hogar — y seguimos siendo tu proveedor.",
+      usHeading: "Us To You Mobile Health",
+      themHeading: "Servicios de telesalud por correo",
+      rows: [
+        {
+          us: "Un clínico llega a tu hogar",
+          them: "Un frasco llega por correo",
+        },
+        {
+          us: "Evaluación clínica presencial",
+          them: "Inyecciones autoadministradas",
+        },
+        {
+          us: "El mismo proveedor en cada visita",
+          them: "Proveedores en línea rotativos",
+        },
+        {
+          us: "Atención primaria + bienestar completos",
+          them: "Solo pérdida de peso",
+        },
+        {
+          us: "Bilingüe, local de San Antonio",
+          them: "Nacional, sin conexión local",
+        },
+      ],
     },
 
     services: {

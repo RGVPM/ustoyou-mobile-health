@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Hanken_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { SITE_URL, NAP } from "@/lib/site";
+import { PageTransition } from "@/components/PageTransition";
 
 // Primary grotesque — variable font covers weights 300 / 400 / 500.
 const hanken = Hanken_Grotesk({
@@ -67,7 +68,9 @@ export default function RootLayout({
       lang="en"
       className={`${hanken.variable} ${plexMono.variable} h-full`}
     >
-      <body className="min-h-full">{children}</body>
+      <body className="min-h-full">
+        <PageTransition>{children}</PageTransition>
+      </body>
     </html>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Logo } from "./Logo";
 import { Button } from "./Button";
@@ -32,6 +32,16 @@ function LangToggle({ className = "" }: { className?: string }) {
 export function Nav() {
   const { t } = useLang();
   const [open, setOpen] = useState(false);
+  // Glassy backdrop fades in only once the page is scrolled — at the very top
+  // the bar is solid (readable over the dark hero and every light page alike).
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const navLabels: Record<string, string> = {
     services: t.nav.services,
@@ -44,7 +54,13 @@ export function Nav() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-parchment/90 backdrop-blur-sm">
+    <header
+      className={`sticky top-0 z-50 transition-[background-color,box-shadow,border-color,backdrop-filter] duration-300 ${
+        scrolled
+          ? "border-b border-line bg-parchment/80 shadow-sm backdrop-blur-md"
+          : "border-b border-transparent bg-parchment"
+      }`}
+    >
       <nav
         className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8 lg:h-20"
         aria-label="Primary"
