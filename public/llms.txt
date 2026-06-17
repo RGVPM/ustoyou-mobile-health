@@ -1,0 +1,31 @@
+# Us To You Mobile Health
+
+> Board-certified mobile medical practice bringing in-home care to San Antonio, TX and greater Bexar County. Same-day sick visits, IV therapy, medical weight loss (GLP-1/GIP), sclerotherapy, physicals, and pediatric & family care. "Personalized care from the comfort of your own home."
+
+## Key facts
+- Location / service area: San Antonio, TX + greater Bexar County (Stone Oak, Alamo Heights, Helotes, Boerne, Schertz, Cibolo, New Braunfels, Converse, Universal City, Live Oak)
+- Phone: (210) 420-0210
+- Hours: Mon–Fri 10 AM–10 PM · Sat 10 AM–2 PM · Sun Closed
+- Lead provider: Marcus De La Fuente, FNP-BC (board-certified family & pediatric nurse practitioner)
+- Care model: in-home / house calls. Board-certified, not just nurses. Transparent flat pricing, no hidden fees. FSA/HSA accepted. Coordinates with your existing primary care provider.
+- Booking: https://link.aestheticrecord.com/widget/form/TULpFYK85HxYj2nIWQpO
+
+## Services
+- [Sick visits & urgent care at home](https://ustoyoumobilehealth.com/services/sick-visits): flu, COVID, strep, RSV, sinus, UTIs, ear infections, minor injuries — diagnosed and treated at home, often same-day.
+- [IV hydration therapy](https://ustoyoumobilehealth.com/services/iv-therapy): rehydration, immunity, energy, recovery, and hangover blends, administered at home.
+- [Medical weight loss (GLP-1 & GIP)](https://ustoyoumobilehealth.com/services/weight-loss): provider-supervised semaglutide & tirzepatide programs with labs, dosing, and follow-up.
+- [Sclerotherapy](https://ustoyoumobilehealth.com/services/sclerotherapy): minimally invasive spider vein treatment at home.
+- [Sports & school physicals](https://ustoyoumobilehealth.com/services/sports-physicals): at-home pre-participation exams with forms completed on the spot.
+- [Pediatric & family care](https://ustoyoumobilehealth.com/services/pediatric-family-care): board-certified care for children and adults.
+
+## Pages
+- [Home](https://ustoyoumobilehealth.com/)
+- [Services](https://ustoyoumobilehealth.com/services)
+- [Pricing](https://ustoyoumobilehealth.com/pricing)
+- [About](https://ustoyoumobilehealth.com/about)
+- [FAQs](https://ustoyoumobilehealth.com/faqs)
+- [Contact & booking](https://ustoyoumobilehealth.com/contact)
+- [Areas served](https://ustoyoumobilehealth.com/areas)
+
+## Full details
+- [Complete business facts for LLMs](https://ustoyoumobilehealth.com/llms-full.txt)
