@@ -3,7 +3,7 @@
  *
  * These are AEO/GEO educational articles: answer-first, conservative, GENERAL
  * education only — no dosing, no individualized advice, no efficacy guarantees.
- * Marcus is always FNP-BC / board-certified nurse practitioner — never
+ * Marcus De La Fuente is always FNP-BC / board-certified nurse practitioner — never
  * "doctor", "physician", or "MD".
  *
  * {{TODO}} discipline:
@@ -656,7 +656,7 @@ const en: Record<string, Guide> = {
       {
         kind: "answer",
         heading: "Who provides my in-home visit at Us To You Mobile Health?",
-        body: "Your in-home visits are provided by Marcus, a board-certified Family Nurse Practitioner (FNP-BC). He works in collaboration with a licensed physician who serves as our Medical Director, providing clinical oversight as required for nurse-practitioner practices in Texas. The Medical Director supports care quality but does not personally perform routine visits.",
+        body: "Your in-home visits are provided by Marcus De La Fuente, a board-certified Family Nurse Practitioner (FNP-BC). He works in collaboration with a licensed physician who serves as our Medical Director, providing clinical oversight as required for nurse-practitioner practices in Texas. The Medical Director supports care quality but does not personally perform routine visits.",
       },
       {
         kind: "list",
@@ -1204,7 +1204,7 @@ const es: Record<string, Guide> = {
       {
         kind: "answer",
         heading: "¿Quién realiza mi visita a domicilio en Us To You Mobile Health?",
-        body: "Tus visitas a domicilio las realiza Marcus, un enfermero practicante familiar certificado (FNP-BC). Trabaja en colaboración con un médico con licencia que funge como nuestro Director Médico, brindando supervisión clínica según lo requerido para las prácticas de enfermeros practicantes en Texas. El Director Médico apoya la calidad de la atención pero no realiza personalmente las visitas de rutina.",
+        body: "Tus visitas a domicilio las realiza Marcus De La Fuente, un enfermero practicante familiar certificado (FNP-BC). Trabaja en colaboración con un médico con licencia que funge como nuestro Director Médico, brindando supervisión clínica según lo requerido para las prácticas de enfermeros practicantes en Texas. El Director Médico apoya la calidad de la atención pero no realiza personalmente las visitas de rutina.",
       },
       {
         kind: "list",

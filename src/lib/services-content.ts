@@ -7,7 +7,7 @@
  * section labels.
  *
  * YMYL discipline: answer-first, conservative, no guarantees, no fabricated
- * data. Marcus is always FNP-BC / board-certified nurse practitioner — never
+ * data. Marcus De La Fuente is always FNP-BC / board-certified nurse practitioner — never
  * "doctor", "physician", or "MD". {{TODO}} marks anything unconfirmed; those
  * markers are kept OUT of FAQ answer text so structured data stays clean.
  */
@@ -96,7 +96,7 @@ export const serviceUI: Record<Lang, ServiceUI> = {
       "We keep pricing transparent and review the full cost with you before any visit is scheduled — no surprise bills. Contact us for a current quote, including whether HSA or FSA funds may apply. {{TODO: confirm current pricing for this service}}",
     yourProvider: "Your provider",
     providerBody:
-      "Every visit is delivered by Marcus, a board-certified Family Nurse Practitioner (FNP-BC), in collaboration with our physician Medical Director — the oversight required for nurse-practitioner practices in Texas.",
+      "Every visit is delivered by Marcus De La Fuente, a board-certified Family Nurse Practitioner (FNP-BC), in collaboration with our physician Medical Director — the oversight required for nurse-practitioner practices in Texas.",
     faqHeading: "Frequently asked questions",
     relatedHeading: "Related services",
     allServices: "All services",
@@ -136,7 +136,7 @@ export const serviceUI: Record<Lang, ServiceUI> = {
       "Mantenemos precios transparentes y revisamos el costo completo contigo antes de agendar cualquier visita — sin facturas sorpresa. Contáctanos para una cotización actual, incluyendo si se pueden aplicar fondos de HSA o FSA. {{TODO: confirmar el precio actual de este servicio}}",
     yourProvider: "Tu proveedor",
     providerBody:
-      "Cada visita la brinda Marcus, un enfermero practicante familiar certificado (FNP-BC), en colaboración con nuestro médico Director Médico — la supervisión requerida para las prácticas de enfermeros practicantes en Texas.",
+      "Cada visita la brinda Marcus De La Fuente, un enfermero practicante familiar certificado (FNP-BC), en colaboración con nuestro médico Director Médico — la supervisión requerida para las prácticas de enfermeros practicantes en Texas.",
     faqHeading: "Preguntas frecuentes",
     relatedHeading: "Servicios relacionados",
     allServices: "Todos los servicios",
@@ -172,7 +172,7 @@ const en: Record<string, ServicePage> = {
       },
       {
         q: "Can a nurse practitioner be my primary care provider?",
-        a: "Yes. A board-certified nurse practitioner can serve as your primary care provider — diagnosing illnesses, ordering and interpreting labs, and prescribing medications. At Us To You Mobile Health, Marcus (FNP-BC) provides this care in collaboration with a physician Medical Director, as required for nurse-practitioner practices in Texas.",
+        a: "Yes. A board-certified nurse practitioner can serve as your primary care provider — diagnosing illnesses, ordering and interpreting labs, and prescribing medications. At Us To You Mobile Health, Marcus De La Fuente (FNP-BC) provides this care in collaboration with a physician Medical Director, as required for nurse-practitioner practices in Texas.",
       },
       {
         q: "Do you treat chronic conditions like diabetes or high blood pressure?",
@@ -500,7 +500,7 @@ const es: Record<string, ServicePage> = {
       },
       {
         q: "¿Un enfermero practicante puede ser mi proveedor de atención primaria?",
-        a: "Sí. Un enfermero practicante certificado puede ser tu proveedor de atención primaria — diagnosticando enfermedades, ordenando e interpretando laboratorios y recetando medicamentos. En Us To You Mobile Health, Marcus (FNP-BC) brinda esta atención en colaboración con un médico Director Médico, según lo requerido para las prácticas de enfermeros practicantes en Texas.",
+        a: "Sí. Un enfermero practicante certificado puede ser tu proveedor de atención primaria — diagnosticando enfermedades, ordenando e interpretando laboratorios y recetando medicamentos. En Us To You Mobile Health, Marcus De La Fuente (FNP-BC) brinda esta atención en colaboración con un médico Director Médico, según lo requerido para las prácticas de enfermeros practicantes en Texas.",
       },
       {
         q: "¿Tratan condiciones crónicas como diabetes o presión alta?",

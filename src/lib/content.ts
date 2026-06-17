@@ -5,7 +5,7 @@
  * text — never image text. Service keys mirror SERVICES[].slug in site.ts.
  *
  * Medical-claim discipline (YMYL): conservative, no guarantees, no fabricated
- * outcomes. Marcus is always "FNP-BC" / "board-certified nurse practitioner" —
+ * outcomes. Marcus De La Fuente is always "FNP-BC" / "board-certified nurse practitioner" —
  * never "doctor", "physician", or "MD/DO".
  */
 
@@ -244,11 +244,11 @@ export const content: Record<Lang, Dict> = {
       eyebrow: "Your care team",
       title: "Licensed clinicians, physician oversight.",
       marcus: {
-        name: "Marcus",
+        name: "Marcus De La Fuente",
         credential: "FNP-BC · Board-Certified Family Nurse Practitioner",
-        bio: "Marcus is a board-certified Family Nurse Practitioner who founded Us To You Mobile Health to bring unhurried, relationship-based care into the home. He treats patients across the lifespan — from pediatrics to adult primary care and wellness — in English and Spanish. {{TODO: confirm Marcus's last name, years of experience, education, and NPI}}",
+        bio: "Marcus De La Fuente is a board-certified Family Nurse Practitioner who founded Us To You Mobile Health to bring unhurried, relationship-based care into the home. He treats patients across the lifespan — from pediatrics to adult primary care and wellness — in English and Spanish. {{TODO: confirm years of experience, education, and NPI}}",
         photoAlt:
-          "Portrait of Marcus, board-certified Family Nurse Practitioner",
+          "Portrait of Marcus De La Fuente, board-certified Family Nurse Practitioner",
       },
       director: {
         label: "Medical Director",
@@ -277,7 +277,7 @@ export const content: Record<Lang, Dict> = {
         },
         {
           q: "Who provides the care?",
-          a: "Care is provided by Marcus, a board-certified Family Nurse Practitioner (FNP-BC), in collaboration with a supervising physician who serves as Medical Director. This structure is standard for nurse-practitioner practices in Texas, so your visit is led by a licensed clinician and backed by physician oversight at every step.",
+          a: "Care is provided by Marcus De La Fuente, a board-certified Family Nurse Practitioner (FNP-BC), in collaboration with a supervising physician who serves as Medical Director. This structure is standard for nurse-practitioner practices in Texas, so your visit is led by a licensed clinician and backed by physician oversight at every step.",
         },
         {
           q: "Which areas do you serve?",
@@ -452,11 +452,11 @@ export const content: Record<Lang, Dict> = {
       eyebrow: "Tu equipo de atención",
       title: "Profesionales con licencia, supervisión médica.",
       marcus: {
-        name: "Marcus",
+        name: "Marcus De La Fuente",
         credential: "FNP-BC · Enfermero Practicante Familiar Certificado",
-        bio: "Marcus es un enfermero practicante familiar certificado que fundó Us To You Mobile Health para llevar al hogar una atención sin prisas y basada en la relación. Atiende a pacientes de todas las edades — desde pediatría hasta atención primaria y bienestar para adultos — en inglés y español. {{TODO: confirmar apellido de Marcus, años de experiencia, formación y NPI}}",
+        bio: "Marcus De La Fuente es un enfermero practicante familiar certificado que fundó Us To You Mobile Health para llevar al hogar una atención sin prisas y basada en la relación. Atiende a pacientes de todas las edades — desde pediatría hasta atención primaria y bienestar para adultos — en inglés y español. {{TODO: confirmar años de experiencia, formación y NPI}}",
         photoAlt:
-          "Retrato de Marcus, enfermero practicante familiar certificado",
+          "Retrato de Marcus De La Fuente, enfermero practicante familiar certificado",
       },
       director: {
         label: "Director Médico",
@@ -485,7 +485,7 @@ export const content: Record<Lang, Dict> = {
         },
         {
           q: "¿Quién brinda la atención?",
-          a: "La atención la brinda Marcus, un enfermero practicante familiar certificado (FNP-BC), en colaboración con un médico supervisor que actúa como Director Médico. Esta estructura es estándar para las prácticas de enfermeros practicantes en Texas, así que tu visita es dirigida por un profesional con licencia y respaldada por supervisión médica.",
+          a: "La atención la brinda Marcus De La Fuente, un enfermero practicante familiar certificado (FNP-BC), en colaboración con un médico supervisor que actúa como Director Médico. Esta estructura es estándar para las prácticas de enfermeros practicantes en Texas, así que tu visita es dirigida por un profesional con licencia y respaldada por supervisión médica.",
         },
         {
           q: "¿Qué áreas atienden?",

@@ -58,7 +58,7 @@ export function AboutPage() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          {/* Marcus — FNP-BC */}
+          {/* Marcus De La Fuente — FNP-BC */}
           <Card surface="parchment" className="flex flex-col gap-6 sm:flex-row sm:items-start">
             <div className="shrink-0">
               <div className="flex h-24 w-24 items-center justify-center rounded-card border border-line bg-stone">

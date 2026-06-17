@@ -5,7 +5,7 @@
  *   /telehealth/weight-loss/[city] (8 Texas metros)
  *
  * YMYL discipline: answer-first, conservative, no efficacy/results guarantees.
- * Marcus is always FNP-BC / board-certified nurse practitioner — never doctor.
+ * Marcus De La Fuente is always FNP-BC / board-certified nurse practitioner — never doctor.
  * TELEHEALTH IS TEXAS-ONLY — copy must never imply availability elsewhere.
  *
  * Anti-doorway rule: per-city `intro`, `whyHere`, `faq`, and metadata are

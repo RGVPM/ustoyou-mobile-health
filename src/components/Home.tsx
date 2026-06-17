@@ -157,7 +157,7 @@ export function Home() {
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-[1.4fr_1fr]">
-          {/* Marcus */}
+          {/* Marcus De La Fuente */}
           <Card className="flex flex-col gap-6 sm:flex-row sm:items-start">
             {/* Photo placeholder — no real headshot to publish yet. */}
             <div className="shrink-0">
@@ -167,7 +167,7 @@ export function Home() {
                 </span>
               </div>
               <p className="t-mono-caption mt-2 max-w-28 text-muted">
-                {/* {{TODO: real headshot of Marcus, FNP-BC}} */}
+                {/* {{TODO: real headshot of Marcus De La Fuente, FNP-BC}} */}
                 photo: pending
               </p>
             </div>

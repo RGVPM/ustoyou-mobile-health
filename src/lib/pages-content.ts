@@ -3,13 +3,13 @@
  *   /about, /pricing, /contact, and legal stubs (/privacy, /terms,
  *   /telehealth-consent, /refund, /accessibility).
  *
- * /about reuses the homepage providers block (Marcus FNP-BC + Medical Director)
+ * /about reuses the homepage providers block (Marcus De La Fuente FNP-BC + Medical Director)
  * via useLang(); this file holds the practice story + page chrome.
  *
  * GROUNDING: never fabricate prices, NPI, credentials, or legal text.
  *  - Prices are {{TODO}} placeholders, never invented.
  *  - Legal bodies are {{TODO: attorney-reviewed legal copy}} — NOT authoritative.
- *  - Marcus is always FNP-BC; collaborating physician is "Medical Director".
+ *  - Marcus De La Fuente is always FNP-BC; collaborating physician is "Medical Director".
  */
 
 import type { Lang } from "./content";
