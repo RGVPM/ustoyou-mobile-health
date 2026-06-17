@@ -224,7 +224,7 @@ export function Home() {
         </motion.dl>
       </section>
 
-      {/* ===================== Why we beat mail-order ===================== */}
+      {/* ============= One practice vs. one product (positioning) ============= */}
       <Section surface="parchment" aria-labelledby="compare-title">
         <AnimatedSection className="max-w-2xl">
           <Eyebrow>{t.compare.eyebrow}</Eyebrow>

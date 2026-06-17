@@ -185,32 +185,32 @@ export const content: Record<Lang, Dict> = {
     },
 
     compare: {
-      eyebrow: "Why we beat mail-order",
-      title: "A clinician at your door — not a vial in the mail.",
+      eyebrow: "One practice, not one product",
+      title: "Your whole-household medical home — not a single-product subscription.",
       intro:
-        "Telehealth delivery services mail you medication and leave the rest to you. We bring hands-on, in-person care into your home — and stay your provider.",
+        "National GLP-1 platforms do one thing. Us To You is a full practice — weight loss included — with a local, board-certified provider you can actually reach, by telehealth or in your home.",
       usHeading: "Us To You Mobile Health",
-      themHeading: "Telehealth delivery services",
+      themHeading: "National GLP-1 platforms",
       rows: [
         {
-          us: "A clinician arrives at your home",
-          them: "A vial arrives in the mail",
+          us: "Weight loss, primary care, IV therapy, B12, peptides, sclerotherapy & pediatrics",
+          them: "GLP-1 weight loss only",
         },
         {
-          us: "Hands-on clinical evaluation",
-          them: "Self-administered injections",
+          us: "A San Antonio FNP-BC who knows your name",
+          them: "A national platform, no local provider",
         },
         {
-          us: "The same provider every visit",
-          them: "Rotating online providers",
+          us: "Telehealth and in-home visits",
+          them: "Telehealth only, no in-person option",
         },
         {
-          us: "Full primary care + wellness",
-          them: "Weight loss only",
+          us: "Fully bilingual care in English & Spanish",
+          them: "No bilingual clinical staff",
         },
         {
-          us: "Bilingual, San Antonio local",
-          them: "National, no local connection",
+          us: "FNP-BC backed by a physician Medical Director",
+          them: "Rotating online prescribers",
         },
       ],
     },
@@ -440,32 +440,32 @@ export const content: Record<Lang, Dict> = {
     },
 
     compare: {
-      eyebrow: "Por qué superamos al envío por correo",
-      title: "Un clínico en tu puerta — no un frasco en el correo.",
+      eyebrow: "Una práctica, no un solo producto",
+      title: "Tu hogar médico para toda la familia — no una suscripción de un solo producto.",
       intro:
-        "Los servicios de telesalud por correo te envían el medicamento y dejan el resto en tus manos. Nosotros llevamos atención presencial y práctica a tu hogar — y seguimos siendo tu proveedor.",
+        "Las plataformas nacionales de GLP-1 hacen una sola cosa. Us To You es una práctica completa — incluida la pérdida de peso — con un proveedor local y certificado al que de verdad puedes contactar, por telesalud o en tu hogar.",
       usHeading: "Us To You Mobile Health",
-      themHeading: "Servicios de telesalud por correo",
+      themHeading: "Plataformas nacionales de GLP-1",
       rows: [
         {
-          us: "Un clínico llega a tu hogar",
-          them: "Un frasco llega por correo",
+          us: "Pérdida de peso, atención primaria, terapia IV, B12, péptidos, escleroterapia y pediatría",
+          them: "Solo pérdida de peso con GLP-1",
         },
         {
-          us: "Evaluación clínica presencial",
-          them: "Inyecciones autoadministradas",
+          us: "Un FNP-BC de San Antonio que sabe tu nombre",
+          them: "Una plataforma nacional, sin proveedor local",
         },
         {
-          us: "El mismo proveedor en cada visita",
-          them: "Proveedores en línea rotativos",
+          us: "Telesalud y visitas a domicilio",
+          them: "Solo telesalud, sin opción presencial",
         },
         {
-          us: "Atención primaria + bienestar completos",
-          them: "Solo pérdida de peso",
+          us: "Atención totalmente bilingüe en inglés y español",
+          them: "Sin personal clínico bilingüe",
         },
         {
-          us: "Bilingüe, local de San Antonio",
-          them: "Nacional, sin conexión local",
+          us: "FNP-BC respaldado por un médico Director Médico",
+          them: "Prescriptores en línea rotativos",
         },
       ],
     },
