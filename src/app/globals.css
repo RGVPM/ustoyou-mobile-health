@@ -1,26 +1,162 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ==========================================================================
+   Us To You Mobile Health — Design System (see DESIGN.md)
+   Apothecary-meets-modern-clinical: warm parchment canvas, deep-navy anchor,
+   azure interactive accent, flat UI, hairline rules (no shadows), pill controls.
+
+   Token note: the legacy `spruce`/`sage` names are retained so existing
+   components re-skin without churn — `spruce` now resolves to deep-navy (the
+   anchor) and `sage` to sky-wash (the highlight). `azure` is the interactive
+   accent (CTAs, links, focus, active nav) — punctuation only, never body text.
+   ========================================================================== */
+
+@theme {
+  /* --- Color tokens --- */
+  --color-parchment: #faf8f1; /* L0 canvas: page bg, card/input surface */
+  --color-stone: #efeae0; /* L1 secondary surface: bands, secondary cards */
+  --color-panel: #c7ccc6; /* L2 low-contrast secondary panels */
+  --color-quiet: #b4b6b1; /* disabled / lowest prominence */
+  --color-ink: #191a17; /* body text on light */
+  --color-muted: #5b5f58; /* secondary text, captions */
+  --color-line: #e3ddd1; /* hairline borders and dividers */
+  --color-on-dark: #f7f4ec; /* text/elements on navy surfaces */
+  --color-fine: #000000; /* legal / fine print only */
+
+  /* Anchor + accent (DESIGN.md: blue-primary) */
+  --color-navy: #0f2a63; /* anchor: headlines, dark sections, borders, icon strokes */
+  --color-azure: #276efa; /* interactive accent: CTA fill, links, active nav, focus */
+  --color-sky: #e3ecfd; /* L4 highlight wash: emphasis bands, badges */
+
+  /* Legacy aliases → repointed to the new system (keeps components in sync) */
+  --color-spruce: #0f2a63; /* = navy */
+  --color-sage: #e3ecfd; /* = sky-wash */
+
+  /* --- Radii --- */
+  --radius-sm: 8px; /* inputs / small controls (only non-pill radius) */
+  --radius-card: 16px;
+  --radius-lg: 32px;
+  --radius-pill: 9999px;
+
+  /* --- Type families (wired from next/font in layout.tsx) --- */
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background-color: var(--color-parchment);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-sky);
+    color: var(--color-navy);
+  }
+
+  /* Visible, on-brand keyboard focus — azure (interactive accent) */
+  :focus-visible {
+    outline: 2px solid var(--color-azure);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* On dark (navy) sections, flip the focus ring to warm white for contrast */
+  .on-spruce :focus-visible {
+    outline-color: var(--color-on-dark);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* --------------------------------------------------------------------------
+   Typographic roles — light-but-confident (DESIGN.md: headlines weight 400,
+   never 300). Tracking tightens as size grows; mono is the only positive
+   tracking. Large roles scale fluidly via clamp().
+   -------------------------------------------------------------------------- */
+@layer components {
+  .t-display {
+    font-size: clamp(2.75rem, 4.5vw + 1rem, 4rem); /* 44 → 64px */
+    font-weight: 400;
+    line-height: 1.04;
+    letter-spacing: -0.025em;
+  }
+
+  .t-h1 {
+    font-size: clamp(2.25rem, 3vw + 1rem, 3rem); /* 36 → 48px */
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  .t-h2 {
+    font-size: clamp(1.75rem, 1.8vw + 1rem, 2.25rem); /* 28 → 36px */
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .t-h3 {
+    font-size: 1.5rem; /* 24px */
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .t-lead {
+    font-size: clamp(1.0625rem, 0.8vw + 0.9rem, 1.25rem); /* 17 → 20px */
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+  }
+
+  .t-body {
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+  }
+
+  .t-caption {
+    font-size: 0.75rem; /* 12px */
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: -0.005em;
+  }
+
+  /* Monospace companion — eyebrows, clinical/product codes, fine annotations. */
+  .t-mono {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem; /* 13px */
+    font-weight: 500;
+    letter-spacing: 0.015em;
+  }
+
+  .t-mono-caption {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem; /* 11px */
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
 }

@@ -1,0 +1,53 @@
+<svg viewBox="0 0 600 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apothecary-clinical botanical composition">
+  <defs>
+    <clipPath id="panel">
+      <rect x="0" y="0" width="600" height="720" rx="32" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect x="0" y="0" width="600" height="720" fill="#DCE7DA" />
+    <rect x="0" y="0" width="600" height="720" fill="#FAF8F1" opacity="0.35" />
+
+    <!-- topographic / clinical arcs -->
+    <g fill="none" stroke="#16352E" stroke-opacity="0.18" stroke-width="1.4">
+      <circle cx="470" cy="150" r="60" />
+      <circle cx="470" cy="150" r="100" />
+      <circle cx="470" cy="150" r="140" />
+      <circle cx="470" cy="150" r="180" />
+    </g>
+
+    <!-- soft sage wash block -->
+    <rect x="40" y="430" width="300" height="250" rx="24" fill="#16352E" fill-opacity="0.06" />
+
+    <!-- eucalyptus sprig -->
+    <g fill="none" stroke="#16352E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 120 C 230 200, 250 340, 210 470" />
+      <g stroke-width="2" fill="#16352E" fill-opacity="0.08">
+        <ellipse cx="172" cy="168" rx="26" ry="16" transform="rotate(-32 172 168)" />
+        <ellipse cx="206" cy="150" rx="26" ry="16" transform="rotate(18 206 150)" />
+        <ellipse cx="206" cy="222" rx="28" ry="17" transform="rotate(-30 206 222)" />
+        <ellipse cx="244" cy="208" rx="28" ry="17" transform="rotate(20 244 208)" />
+        <ellipse cx="228" cy="292" rx="30" ry="18" transform="rotate(-26 228 292)" />
+        <ellipse cx="266" cy="282" rx="30" ry="18" transform="rotate(24 266 282)" />
+        <ellipse cx="226" cy="368" rx="30" ry="18" transform="rotate(-22 226 368)" />
+        <ellipse cx="262" cy="362" rx="30" ry="18" transform="rotate(26 262 362)" />
+      </g>
+    </g>
+
+    <!-- apothecary bottle -->
+    <g fill="none" stroke="#16352E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="372" y="372" width="120" height="232" rx="20" fill="#FAF8F1" />
+      <path d="M412 372 v-26 h40 v26" />
+      <path d="M404 346 h56" />
+      <line x1="372" y1="430" x2="492" y2="430" />
+      <path d="M398 480 h68 M398 512 h68 M398 544 h40" stroke-opacity="0.4" stroke-width="2" />
+      <circle cx="432" cy="453" r="11" fill="#DCE7DA" />
+      <path d="M432 447 v12 M426 453 h12" stroke-width="2" />
+    </g>
+
+    <!-- droplet accent -->
+    <path d="M120 540 c 22 28, 36 44, 36 64 a 36 36 0 0 1 -72 0 c 0 -20, 14 -36, 36 -64 Z"
+      fill="#16352E" fill-opacity="0.9" />
+    <path d="M104 600 a 20 20 0 0 0 20 20" fill="none" stroke="#FAF8F1" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+</svg>
