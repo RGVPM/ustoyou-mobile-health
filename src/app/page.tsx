@@ -244,17 +244,20 @@ export default function Home() {
       {/* FAQ (AEO bonus) */}
       <Section id="faq">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-          <SectionHeading
-            eyebrow="Common questions"
-            title="Answers, before you ask"
-            lead="More on the dedicated FAQ page."
-          />
+          <div>
+            <SectionHeading
+              eyebrow="Common questions"
+              title="Answers, before you ask"
+              lead="A few of the questions we hear most."
+            />
+            <Link
+              href="/faqs"
+              className="mt-6 inline-flex font-semibold text-[var(--color-primary)] hover:underline"
+            >
+              See all FAQs →
+            </Link>
+          </div>
           <FAQAccordion faqs={HOME_FAQS} />
-        </div>
-        <div className="mt-8 text-center lg:text-left lg:pl-[calc(40%+3rem)]">
-          <Link href="/faqs" className="font-semibold text-[var(--color-primary)] hover:underline">
-            See all FAQs →
-          </Link>
         </div>
       </Section>
 

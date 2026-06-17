@@ -56,7 +56,7 @@ export function TestimonialCarousel() {
           <button
             onClick={() => go(-1)}
             aria-label="Previous testimonial"
-            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--color-line)] text-[var(--color-ink-soft)] transition-colors hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
+            className="grid h-11 w-11 place-items-center rounded-full border border-[var(--color-line)] text-[var(--color-ink-soft)] transition-colors hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
           >
             <ChevronLeft className="h-5 w-5" aria-hidden />
           </button>
@@ -79,7 +79,7 @@ export function TestimonialCarousel() {
           <button
             onClick={() => go(1)}
             aria-label="Next testimonial"
-            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--color-line)] text-[var(--color-ink-soft)] transition-colors hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
+            className="grid h-11 w-11 place-items-center rounded-full border border-[var(--color-line)] text-[var(--color-ink-soft)] transition-colors hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
           >
             <ChevronRight className="h-5 w-5" aria-hidden />
           </button>

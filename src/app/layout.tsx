@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
 import { SITE_URL, NAP } from "@/data/site";
@@ -47,6 +47,12 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   category: "Health",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0e7c86",
 };
 
 export default function RootLayout({

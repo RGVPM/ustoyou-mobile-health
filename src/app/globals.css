@@ -25,8 +25,10 @@
   --color-line: #dce7e8; /* hairline borders on light */
   --color-line-soft: #eef4f5;
 
-  --color-success: #1f9d6b; /* availability / "available today" badges */
+  --color-success: #1f9d6b; /* availability dot / accents (graphic use) */
+  --color-success-text: #0f7048; /* AA-compliant green for text on success-bg */
   --color-success-bg: #e6f6ee;
+  --color-accent-text: #0c6b74; /* AA-compliant teal for small label text (eyebrows) */
 
   --color-on-dark: #f3fbfb; /* text on teal/navy surfaces */
   --color-on-dark-muted: #b6d6da; /* muted text on dark */
@@ -140,7 +142,7 @@
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--color-primary);
+    color: var(--color-accent-text);
   }
 }
 

@@ -21,8 +21,8 @@ export function Counter({
   useEffect(() => {
     if (!inView) return;
     if (reduce) {
-      setDisplay(value);
-      return;
+      const jump = requestAnimationFrame(() => setDisplay(value));
+      return () => cancelAnimationFrame(jump);
     }
     let raf = 0;
     let start: number | null = null;

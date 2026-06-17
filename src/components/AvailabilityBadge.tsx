@@ -13,7 +13,7 @@ export function AvailabilityBadge({
       className={cn(
         "inline-flex items-center gap-2 rounded-[var(--radius-pill)] px-3.5 py-1.5 text-sm font-medium",
         tone === "light"
-          ? "bg-[var(--color-success-bg)] text-[var(--color-success)]"
+          ? "bg-[var(--color-success-bg)] text-[var(--color-success-text)]"
           : "bg-white/10 text-[var(--color-on-dark)]",
         className,
       )}
