@@ -1,76 +1,60 @@
 import type { Metadata } from "next";
-import { Hanken_Grotesk, IBM_Plex_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
-import { SITE_URL, NAP } from "@/lib/site";
-import { PageTransition } from "@/components/PageTransition";
+import { SITE_URL, NAP } from "@/data/site";
 
-// Primary grotesque — variable font covers weights 300 / 400 / 500.
-const hanken = Hanken_Grotesk({
+// Display / headline face.
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-hanken",
+  variable: "--font-bricolage",
+  weight: ["400", "500", "600", "700", "800"],
 });
 
-// Mono companion — clinical/product codes and annotations only.
-const plexMono = IBM_Plex_Mono({
+// Body face.
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500"],
   display: "swap",
-  variable: "--font-plex-mono",
+  variable: "--font-inter",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default:
-      "Us To You Mobile Health | Bilingual In-Home Medical Care in San Antonio",
+    default: "Mobile Doctor & House Calls in San Antonio | Us To You Mobile Health",
     template: "%s | Us To You Mobile Health",
   },
   description:
-    "Bilingual in-home medical care in San Antonio, TX. House calls and primary care, medical weight loss, IV therapy, B12, peptides, sclerotherapy, and pediatrics — from a board-certified nurse practitioner (FNP-BC).",
+    "Board-certified, in-home medical care in San Antonio, TX. Same-day sick visits, IV therapy, medical weight loss (GLP-1), sclerotherapy, physicals, and pediatric & family care — evenings until 10 PM.",
   applicationName: NAP.name,
-  alternates: {
-    canonical: "/",
-    languages: {
-      "en-US": "/",
-      // {{TODO: add a dedicated Spanish route (e.g. /es) in a later pass}}
-    },
-  },
+  authors: [{ name: "The RGV Performance Marketing Team" }],
+  creator: "The RGV Performance Marketing Team",
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
     siteName: NAP.name,
-    title:
-      "Us To You Mobile Health | Bilingual In-Home Medical Care in San Antonio",
+    title: "Mobile Doctor & House Calls in San Antonio | Us To You Mobile Health",
     description:
-      "Concierge in-home medical care for San Antonio — primary care house calls, weight loss, IV therapy, and more, in English and Spanish.",
+      "Board-certified in-home care for San Antonio — same-day sick visits, IV therapy, medical weight loss, and more, brought to your door.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Us To You Mobile Health",
+    title: "Us To You Mobile Health — San Antonio House Calls",
     description:
-      "Bilingual in-home medical care in San Antonio, TX from a board-certified nurse practitioner (FNP-BC).",
+      "Board-certified in-home medical care in San Antonio, TX. Same-day sick visits, IV therapy, weight loss, and more.",
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: { index: true, follow: true },
+  category: "Health",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${hanken.variable} ${plexMono.variable} h-full`}
-    >
-      <body className="min-h-full">
-        <PageTransition>{children}</PageTransition>
-      </body>
+    <html lang="en" className={`${bricolage.variable} ${inter.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
