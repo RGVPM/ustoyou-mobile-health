@@ -211,6 +211,19 @@
     to { height: 0; opacity: 0; }
   }
 
+  /* Floating accent dot for the hero (position set inline). */
+  .ambient-dot {
+    position: absolute;
+    border-radius: 9999px;
+    background: rgba(0, 200, 220, 0.6);
+    box-shadow: 0 0 12px rgba(0, 200, 220, 0.5);
+    animation: dot-float 12s ease-in-out infinite;
+  }
+  @keyframes dot-float {
+    0%, 100% { transform: translateY(0) scale(1); opacity: 0.5; }
+    50% { transform: translateY(-24px) scale(1.3); opacity: 0.9; }
+  }
+
   @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
   @keyframes slide-in {
     from { transform: translateX(100%); }
